@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - IML625</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Header Banner Services */
+    .wr-services-banner {
+      background-color: #0b241a;
+      color: #f3f6f4;
+      text-align: center;
+      padding: 135px 8% 58px;
+      border-bottom: 1px solid rgba(243, 246, 244, 0.12);
+    }
+
+    .wr-services-banner h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 46px;
+      font-weight: normal;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .wr-services-banner p {
+      font-size: 16px;
+      color: #b8cfc0;
+    }
+
+    /* Blok 2 Lajur Selang-Seli */
+    .wr-service-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 460px;
+      width: 100%;
+    }
+
+    .wr-service-media {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      overflow: hidden;
+      background-color: #1b4332;
+    }
+
+    .wr-service-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .wr-service-content {
+      background-color: #f3f6f4;
+      color: #0f2e22;
+      padding: 64px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .wr-service-content h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 32px;
+      font-weight: normal;
+      color: #0f2e22;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid #1b4332;
+      margin-bottom: 24px;
+      display: inline-block;
+    }
+
+    .wr-service-content p {
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: #2b4437;
+      max-width: 470px;
+    }
+
+    /* Baris kedua: Teks di kiri, Gambar di kanan */
+    .wr-service-row.reverse .wr-service-content {
+      order: 1;
+    }
+
+    .wr-service-row.reverse .wr-service-media {
+      order: 2;
+    }
+
+    @media (max-width: 900px) {
+      .wr-service-row {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .wr-service-row.reverse .wr-service-content {
+        order: 2;
+      }
+
+      .wr-service-row.reverse .wr-service-media {
+        order: 1;
+      }
+
+      .wr-service-media {
+        min-height: 260px;
+      }
+
+      .wr-service-content {
+        padding: 44px 6%;
+      }
+
+      .wr-services-banner h1 {
+        font-size: 36px;
+      }
+
+      .wr-service-content h2 {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR SERAGAM -->
+  <nav>
+    <a href="index.html" class="logo">
+      <img
+        src="logo removebg.png"
+        alt="Wildlife &amp; Rainforest Digital Library"
+        class="nav-logo-img"
+      />
+      <span>IML<span>625</span></span>
+    </a>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="e-resources.html">E-Resources</a>
+        <ul class="dropdown-menu">
+          <li><a href="e-books.html">E-Books</a></li>
+          <li><a href="e-journals.html">E-Journals</a></li>
+          <li><a href="e-magazines.html">E-Magazines</a></li>
+        </ul>
+      </li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="team.html">Meet My Team</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <span title="Quick Search">🔍</span>
+      <button class="login-btn">Login</button>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="wr-services-banner">
+    <h1>Services</h1>
+    <p>Providing Everything You Need</p>
+  </header>
+
+  <main>
+    <!-- 1. Web-OPAC (Gambar Kiri, Teks Kanan) -->
+    <section class="wr-service-row">
+      <div class="wr-service-media">
+        <img
+          src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85"
+          alt="Digital catalog search on computer"
+        >
+      </div>
+      <div class="wr-service-content">
+        <h2>Web-OPAC</h2>
+        <p>
+          Web-OPAC (Web Online Public Access Catalog) allows students and researchers to search digital books, biodiversity journals, species guides, and multimedia materials in our library collection, check resource availability, and access reference records smoothly.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. Institutional Repository (Teks Kiri, Gambar Kanan) -->
+    <section class="wr-service-row reverse">
+      <div class="wr-service-content">
+        <h2>Institutional Repository</h2>
+        <p>
+          Our Institutional Repository preserves and organises academic papers, research notes, conservation reports, and student study materials related to rainforest ecology and wildlife protection for long-term reference and scholarly visibility.
+        </p>
+      </div>
+      <div class="wr-service-media">
+        <img
+          src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=85"
+          alt="Library shelves and academic research archive"
+        >
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED FOOTER -->
+  <div id="shared-footer"></div>
+  <script src="footer.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

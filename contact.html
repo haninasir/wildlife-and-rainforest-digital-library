@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | WILDLIFE &amp; RAINFOREST</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR SERAGAM -->
+    <nav>
+        <a href="index.html" class="logo">
+            <img
+                src="logo removebg.png"
+                alt="Wildlife &amp; Rainforest Digital Library"
+                class="nav-logo-img"
+            />
+            <span>IML<span>625</span></span>
+        </a>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="e-resources.html">E-Resources</a>
+                <ul class="dropdown-menu">
+                    <li><a href="e-books.html">E-Books</a></li>
+                    <li><a href="e-journals.html">E-Journals</a></li>
+                    <li><a href="e-magazines.html">E-Magazines</a></li>
+                </ul>
+            </li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Meet My Team</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <span title="Quick Search">🔍</span>
+            <button class="login-btn">Login</button>
+        </div>
+    </nav>
+
+
+    <!-- CONTACT PAGE -->
+    <main>
+
+        <!-- CONTACT CONTENT -->
+        <section class="contact-main">
+
+            <div class="contact-layout">
+
+                <!-- LEFT SIDE -->
+                <div class="contact-left">
+
+                    <!-- CONTACT INFORMATION -->
+                    <div class="info-card">
+
+                        <div class="card-top">
+                            <span class="small-label">CONTACT INFORMATION</span>
+                            <span class="card-number">01</span>
+                        </div>
+
+                        <h3>
+                            Let's start<br>
+                            a conversation.
+                        </h3>
+
+                        <p class="info-description">
+                            Reach out to us for enquiries,
+                            suggestions or feedback about
+                            our digital library.
+                        </p>
+
+                        <!-- EMAIL -->
+                        <div class="info-item">
+                            <div class="info-icon">✉</div>
+                            <div>
+                                <span class="info-label">EMAIL US</span>
+                                <p>wildliferainforest.library@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <!-- PURPOSE -->
+                        <div class="info-item">
+                            <div class="info-icon">🌿</div>
+                            <div>
+                                <span class="info-label">OUR PURPOSE</span>
+                                <p>Discover. Learn. Protect.</p>
+                            </div>
+                        </div>
+
+                        <div class="info-bottom">
+                            <span>WILDLIFE &amp; RAINFOREST</span>
+                            <span>EXPLORE THE WILD →</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- SOCIAL MEDIA -->
+                    <div class="social-card">
+
+                        <span class="small-label">FOLLOW OUR JOURNEY</span>
+
+                        <h3>
+                            Stay connected<br>
+                            <span>with the wild.</span>
+                        </h3>
+
+                        <p>
+                            Follow us on social media for
+                            updates, discoveries and
+                            nature-inspired content.
+                        </p>
+
+                        <!-- INSTAGRAM -->
+                        <a href="https://www.instagram.com/wildlife.rainforest/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="social-link instagram">
+                            <div class="social-icon instagram-icon">
+                                <span>◎</span>
+                            </div>
+                            <div class="social-text">
+                                <span>INSTAGRAM</span>
+                                <strong>@wildlife.rainforest</strong>
+                            </div>
+                            <span class="social-arrow">↗</span>
+                        </a>
+
+                        <!-- FACEBOOK -->
+                        <a href="https://www.facebook.com/Wildlife.Rainforest/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="social-link facebook">
+                            <div class="social-icon facebook-icon">
+                                <span>f</span>
+                            </div>
+                            <div class="social-text">
+                                <span>FACEBOOK</span>
+                                <strong>Wildlife. Rainforest</strong>
+                            </div>
+                            <span class="social-arrow">↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE: CONTACT FORM -->
+                <div class="contact-form-card" id="contact-form">
+
+                    <div class="form-header">
+                        <div>
+                            <span class="small-label">CONTACT FORM</span>
+                            <h3>Send us a message</h3>
+                        </div>
+                        <div class="form-decoration">✦</div>
+                    </div>
+
+                    <p class="form-intro">
+                        Fill in the details below and
+                        let us know what's on your mind.
+                    </p>
+
+                    <form class="contact-form" id="contactForm">
+
+                        <!-- NAME -->
+                        <div class="form-group">
+                            <label for="name">FULL NAME</label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Your name"
+                                required>
+                        </div>
+
+                        <!-- EMAIL -->
+                        <div class="form-group">
+                            <label for="email">EMAIL ADDRESS</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="you@example.com"
+                                required>
+                        </div>
+
+                        <!-- SUBJECT -->
+                        <div class="form-group">
+                            <label for="subject">SUBJECT</label>
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                placeholder="What would you like to discuss?"
+                                required>
+                        </div>
+
+                        <!-- MESSAGE -->
+                        <div class="form-group">
+                            <label for="message">YOUR MESSAGE</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Write your message here..."
+                                required></textarea>
+                        </div>
+
+                        <!-- BUTTON -->
+                        <button type="submit" class="send-button">
+                            <span>SEND MESSAGE</span>
+                            <span class="button-arrow">↗</span>
+                        </button>
+
+                        <p class="form-note" id="formStatus">
+                            🌱 Thank you for connecting with WILDLIFE &amp; RAINFOREST.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="shared-footer"></div>
+
+    <script>
+      const contactForm = document.getElementById("contactForm");
+      const formStatus = document.getElementById("formStatus");
+
+      if (contactForm && formStatus) {
+        contactForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const nameInput = document.getElementById("name");
+          const senderName = nameInput && nameInput.value.trim() ? nameInput.value.trim() : "there";
+          formStatus.textContent = `🌿 Thank you, ${senderName}! Your message has been recorded.`;
+          contactForm.reset();
+        });
+      }
+    </script>
+    <script src="script.js"></script>
+
+</body>
+</html>
